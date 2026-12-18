@@ -1,0 +1,131 @@
+{
+ "base_plain": {
+  "mode": "plain",
+  "decode": "greedy",
+  "n": 200,
+  "acc": 0.455,
+  "strict": 0.435,
+  "secs": 104
+ },
+ "base_rich": {
+  "mode": "rich",
+  "decode": "greedy",
+  "n": 200,
+  "acc": 0.465,
+  "strict": 0.44,
+  "secs": 126
+ },
+ "base_retr": {
+  "mode": "retr",
+  "decode": "greedy",
+  "n": 200,
+  "acc": 0.425,
+  "strict": 0.405,
+  "secs": 103
+ },
+ "base_rich_retr": {
+  "mode": "rich_retr",
+  "decode": "greedy",
+  "n": 200,
+  "acc": 0.465,
+  "strict": 0.44,
+  "secs": 113
+ },
+ "v1_plain": {
+  "mode": "plain",
+  "decode": "greedy",
+  "n": 200,
+  "acc": 0.655,
+  "strict": 0.635,
+  "secs": 170
+ },
+ "v1_rich": {
+  "mode": "rich",
+  "decode": "greedy",
+  "n": 200,
+  "acc": 0.665,
+  "strict": 0.655,
+  "secs": 190
+ },
+ "v1_retr": {
+  "mode": "retr",
+  "decode": "greedy",
+  "n": 200,
+  "acc": 0.64,
+  "strict": 0.62,
+  "secs": 152
+ },
+ "v1_plain_fix": {
+  "mode": "plain",
+  "decode": "fix",
+  "n": 200,
+  "acc": 0.665,
+  "strict": 0.645,
+  "secs": 201,
+  "repaired": 31
+ },
+ "v1_plain_sc": {
+  "mode": "plain",
+  "decode": "sc",
+  "n": 200,
+  "acc": 0.7,
+  "strict": 0.685,
+  "secs": 716
+ },
+ "train_v2": {
+  "mode": "rich",
+  "r": 32,
+  "epochs": 1,
+  "loss": 0.15219475587025524,
+  "mins": 195
+ },
+ "v2_rich": {
+  "mode": "rich",
+  "decode": "greedy",
+  "n": 200,
+  "acc": 0.695,
+  "strict": 0.68,
+  "secs": 161
+ },
+ "v2_rich_retr": {
+  "mode": "rich_retr",
+  "decode": "greedy",
+  "n": 200,
+  "acc": 0.68,
+  "strict": 0.665,
+  "secs": 158
+ },
+ "v2_rich_fix": {
+  "mode": "rich",
+  "decode": "fix",
+  "n": 200,
+  "acc": 0.73,
+  "strict": 0.715,
+  "secs": 194,
+  "repaired": 30
+ },
+ "v2_rich_sc": {
+  "mode": "rich",
+  "decode": "sc",
+  "n": 200,
+  "acc": 0.74,
+  "strict": 0.725,
+  "secs": 746
+ },
+ "v2_rich_sc_FULL": {
+  "mode": "rich",
+  "decode": "sc",
+  "n": 1034,
+  "acc": 0.7456479690522244,
+  "strict": 0.7243713733075435,
+  "secs": 3567
+ },
+ "base_plain_FULL": {
+  "mode": "plain",
+  "decode": "greedy",
+  "n": 1034,
+  "acc": 0.45164410058027077,
+  "strict": 0.43133462282398455,
+  "secs": 472
+ }
+}

@@ -1,0 +1,10 @@
+# Runs on Kaggle (Python 3.13, CUDA GPU). Kaggle's preinstalled torch is kept.
+transformers
+peft
+trl
+bitsandbytes
+accelerate
+datasets
+mlflow
+rank_bm25
+scipy
