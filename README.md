@@ -27,7 +27,7 @@ All runs use the same 200 dev questions (20 databases, none in training). Accura
 ## What I learned
 
 1. **Fine-tuning mattered far more than prompting.** The base model could not use richer schema context (+1 point). Once trained on that format, it could (+4 over LoRA v1).
-2. **Schema retrieval hurt on Spider** (−1.5 to −3 points for every model). Spider schemas are small enough to fit whole, so dropping tables mostly removes ones the query needs. In my [DataLens](https://github.com/VishwasPrabhakara/datalens) project, on a 208-table schema, retrieval was necessary. Whether to retrieve depends on schema size.
+2. **Schema retrieval hurt on Spider** (−1.5 to −3 points for every model). Spider schemas are small enough to fit whole, so dropping tables mostly removes ones the query needs. In my [DataLens](https://github.com/VishwasPrabhakara/datalens) project, on a 208-table schema, the full schema also beat retrieval (84.4% vs 74.0% for the top 5 tables), so retrieval has to earn its place by measurement.
 3. **Inference tricks stack on top of fine-tuning.** Self-correction and self-consistency added up to +4.5 points with no extra training.
 4. **Caveat:** LoRA v2 changed both the prompt and the rank, so its +4 cannot be split between them.
 
